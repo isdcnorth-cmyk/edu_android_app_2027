@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>معرض إبداعي - تصميم مستقبلية</title>
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: #0f172a;
+            color: #f8fafc;
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            overflow: hidden;
+            position: relative;
+        }
+        .bg-glow {
+            position: absolute;
+            width: 400px;
+            height: 400px;
+            background: linear-gradient(135deg, #3b82f6, #ec4899);
+            filter: blur(100px);
+            border-radius: 50%;
+            z-index: -1;
+            animation: moveGlow 8s infinite alternate;
+        }
+        @keyframes moveGlow {
+            0% { transform: translate(-150px, -150px); }
+            100% { transform: translate(150px, 150px); }
+        }
+        .container {
+            text-align: center;
+            background: rgba(30, 41, 59, 0.7);
+            backdrop-filter: blur(16px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            padding: 40px;
+            border-radius: 24px;
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.5);
+            max-width: 600px;
+            width: 90%;
+        }
+        h1 {
+            font-size: 2.5rem;
+            margin-bottom: 15px;
+            background: linear-gradient(90deg, #60a5fa, #f472b6);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        p {
+            color: #94a3b8;
+            font-size: 1.1rem;
+            margin-bottom: 30px;
+            line-height: 1.6;
+        }
+        .cards-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+            gap: 15px;
+            margin-bottom: 30px;
+        }
+        .feature-card {
+            background: rgba(51, 65, 85, 0.5);
+            padding: 20px;
+            border-radius: 12px;
+            border: 1px solid rgba(255, 255, 255, 0.05);
+            transition: transform 0.3s, background 0.3s;
+        }
+        .feature-card:hover {
+            transform: translateY(-5px);
+            background: rgba(51, 65, 85, 0.8);
+            border-color: #3b82f6;
+        }
+        .feature-card h3 {
+            font-size: 1.1rem;
+            margin-bottom: 8px;
+            color: #e2e8f0;
+        }
+        .feature-card span {
+            font-size: 0.9rem;
+            color: #64748b;
+        }
+        .btn-glow {
+            background: linear-gradient(135deg, #3b82f6, #2563eb);
+            color: white;
+            border: none;
+            padding: 12px 30px;
+            font-size: 1rem;
+            font-weight: bold;
+            border-radius: 50px;
+            cursor: pointer;
+            box-shadow: 0 4px 15px rgba(59, 130, 246, 0.4);
+            transition: all 0.3s ease;
+        }
+        .btn-glow:hover {
+            transform: scale(1.05);
+            box-shadow: 0 6px 20px rgba(59, 130, 246, 0.6);
+        }
+    </style>
+</head>
+<body>
+    <div class="bg-glow"></div>
+    <div class="container">
+        <h1>إبداع بلا حدود</h1>
+        <p>تصميم حديث مستوحى من واجهات المستقبل، تم رفعه وتطويره بواسطة منجز عبر GitHub.</p>
+        
+        <div class="cards-grid">
+            <div class="feature-card">
+                <h3>سرعة عالية</h3>
+                <span>أداء فائق السلاسة</span>
+            </div>
+            <div class="feature-card">
+                <h3>تصميم عصري</h3>
+                <span>الزجاج المتوهج</span>
+            </div>
+            <div class="feature-card">
+                <h3>متجاوب</h3>
+                <span>يعمل على كل الأجهزة</span>
+            </div>
+        </div>
+
+        <button class="btn-glow" onclick="alert('أهلاً بك في عالم التصميم المستقبلي!')">اكتشف المزيد</button>
+    </div>
+</body>
+</html>
